@@ -1,0 +1,16 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Login</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>Login (Admin)</h1>
+  <form method="POST" action="/login">
+    <label>পাসওয়ার্ড<br><input type="password" name="password" required></label><br>
+    <button type="submit">লগইন</button>
+  </form>
+  <p>ডিফল্ট পাসওয়ার্ড হচ্ছে <code>adminpass</code> — কিন্তু production-এ অবশ্যই পরিবেশ ভেরিয়েবল সেট করে বদলাতে হবে (ADMIN_PASS)</p>
+</body>
+</html>
